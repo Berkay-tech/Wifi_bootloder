@@ -54,3 +54,5 @@ web/
 .pub/
 build/
 .dart_tool/
+
+.venv/

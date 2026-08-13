@@ -1,0 +1,274 @@
+object MainForm: TMainForm
+  Left = 0
+  Top = 0
+  Caption = 'Seeder Dashboard'
+  ClientHeight = 800
+  ClientWidth = 400
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop, iPhone, iPad]
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  object VertScrollBox: TVertScrollBox
+    Align = Client
+    Size.Width = 400.000000000000000000
+    Size.Height = 740.000000000000000000
+    Size.PlatformDefault = False
+    object HeaderLayout: TLayout
+      Align = Top
+      Size.Width = 400.000000000000000000
+      Size.Height = 80.000000000000000000
+      Size.PlatformDefault = False
+      object HeaderRect: TRectangle
+        Align = Client
+        Fill.Color = xFF0F6E3B
+        Size.Width = 400.000000000000000000
+        Size.Height = 80.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Kind = None
+      end
+      object HeaderLabel: TLabel
+        Align = Client
+        Margins.Left = 16.000000000000000000
+        Size.Width = 384.000000000000000000
+        Size.Height = 80.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 24.000000000000000000
+        TextSettings.Font.Style = [fsBold]
+        TextSettings.FontColor = claWhite
+        Text = 'Seeder Dashboard'
+      end
+    end
+    object HeroLayout: TLayout
+      Align = Top
+      Margins.Left = 16.000000000000000000
+      Margins.Top = 16.000000000000000000
+      Margins.Right = 16.000000000000000000
+      Size.Width = 368.000000000000000000
+      Size.Height = 180.000000000000000000
+      Size.PlatformDefault = False
+      object HeroImageRect: TRectangle
+        Align = Client
+        Fill.Color = xFF19854B
+        Size.Width = 368.000000000000000000
+        Size.Height = 180.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Kind = None
+        XRadius = 16.000000000000000000
+        YRadius = 16.000000000000000000
+      end
+      object HeroTextLabel: TLabel
+        Align = Bottom
+        Margins.Left = 16.000000000000000000
+        Margins.Bottom = 16.000000000000000000
+        Size.Width = 352.000000000000000000
+        Size.Height = 30.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.Font.Size = 18.000000000000000000
+        TextSettings.Font.Style = [fsBold]
+        TextSettings.FontColor = claWhite
+        Text = 'Primary Planter - 12 Units'
+      end
+    end
+    object MetricsHorzScroll: THorzScrollBox
+      Align = Top
+      Margins.Top = 16.000000000000000000
+      Size.Width = 400.000000000000000000
+      Size.Height = 100.000000000000000000
+      Size.PlatformDefault = False
+      object LayoutSpeed: TLayout
+        Align = Left
+        Margins.Left = 16.000000000000000000
+        Size.Width = 140.000000000000000000
+        Size.Height = 100.000000000000000000
+        Size.PlatformDefault = False
+        object RectSpeed: TRectangle
+          Align = Client
+          Fill.Color = claWhite
+          Size.Width = 140.000000000000000000
+          Size.Height = 100.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Kind = None
+          XRadius = 16.000000000000000000
+          YRadius = 16.000000000000000000
+        end
+        object LabelSpeedTitle: TLabel
+          Align = Top
+          Margins.Left = 16.000000000000000000
+          Margins.Top = 32.000000000000000000
+          Size.Width = 124.000000000000000000
+          Size.Height = 20.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.FontColor = claGray
+          Text = 'Speed'
+        end
+        object LabelSpeedValue: TLabel
+          Align = Top
+          Margins.Left = 16.000000000000000000
+          Size.Width = 124.000000000000000000
+          Size.Height = 30.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          TextSettings.Font.Style = [fsBold]
+          TextSettings.FontColor = claBlack
+          Text = '0.0 Km/h'
+        end
+      end
+      object LayoutArea: TLayout
+        Align = Left
+        Margins.Left = 16.000000000000000000
+        Size.Width = 140.000000000000000000
+        Size.Height = 100.000000000000000000
+        Size.PlatformDefault = False
+        object RectArea: TRectangle
+          Align = Client
+          Fill.Color = claWhite
+          Size.Width = 140.000000000000000000
+          Size.Height = 100.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Kind = None
+          XRadius = 16.000000000000000000
+          YRadius = 16.000000000000000000
+        end
+        object LabelAreaTitle: TLabel
+          Align = Top
+          Margins.Left = 16.000000000000000000
+          Margins.Top = 32.000000000000000000
+          Size.Width = 124.000000000000000000
+          Size.Height = 20.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.FontColor = claGray
+          Text = 'Area'
+        end
+        object LabelAreaValue: TLabel
+          Align = Top
+          Margins.Left = 16.000000000000000000
+          Size.Width = 124.000000000000000000
+          Size.Height = 30.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          TextSettings.Font.Style = [fsBold]
+          TextSettings.FontColor = claBlack
+          Text = '0.0 Ha'
+        end
+      end
+      object LayoutVacuum: TLayout
+        Align = Left
+        Margins.Left = 16.000000000000000000
+        Size.Width = 140.000000000000000000
+        Size.Height = 100.000000000000000000
+        Size.PlatformDefault = False
+        object RectVacuum: TRectangle
+          Align = Client
+          Fill.Color = claWhite
+          Size.Width = 140.000000000000000000
+          Size.Height = 100.000000000000000000
+          Size.PlatformDefault = False
+          Stroke.Kind = None
+          XRadius = 16.000000000000000000
+          YRadius = 16.000000000000000000
+        end
+        object LabelVacuumTitle: TLabel
+          Align = Top
+          Margins.Left = 16.000000000000000000
+          Margins.Top = 32.000000000000000000
+          Size.Width = 124.000000000000000000
+          Size.Height = 20.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.FontColor = claGray
+          Text = 'Vacuum'
+        end
+        object LabelVacuumValue: TLabel
+          Align = Top
+          Margins.Left = 16.000000000000000000
+          Size.Width = 124.000000000000000000
+          Size.Height = 30.000000000000000000
+          Size.PlatformDefault = False
+          TextSettings.Font.Size = 16.000000000000000000
+          TextSettings.Font.Style = [fsBold]
+          TextSettings.FontColor = claBlack
+          Text = '0.0 mBar'
+        end
+      end
+    end
+    object AveragesLayout: TLayout
+      Align = Top
+      Margins.Left = 16.000000000000000000
+      Margins.Top = 16.000000000000000000
+      Margins.Right = 16.000000000000000000
+      Size.Width = 368.000000000000000000
+      Size.Height = 80.000000000000000000
+      Size.PlatformDefault = False
+      object RectAverages: TRectangle
+        Align = Client
+        Fill.Color = xFF0F6E3B
+        Size.Width = 368.000000000000000000
+        Size.Height = 80.000000000000000000
+        Size.PlatformDefault = False
+        Stroke.Kind = None
+        XRadius = 12.000000000000000000
+        YRadius = 12.000000000000000000
+      end
+      object LabelAvgSpacing: TLabel
+        Align = Left
+        Size.Width = 184.000000000000000000
+        Size.Height = 80.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.HorzAlign = Center
+        TextSettings.Font.Style = [fsBold]
+        TextSettings.FontColor = claWhite
+        Text = 'Avg Spacing: 0.0 cm'
+      end
+      object LabelAvgSeeds: TLabel
+        Align = Right
+        Size.Width = 184.000000000000000000
+        Size.Height = 80.000000000000000000
+        Size.PlatformDefault = False
+        TextSettings.HorzAlign = Center
+        TextSettings.Font.Style = [fsBold]
+        TextSettings.FontColor = claWhite
+        Text = 'Avg Seeds: 0.0 / m2'
+      end
+    end
+    object UnitsGridLayout: TGridLayout
+      Align = Top
+      Margins.Left = 16.000000000000000000
+      Margins.Top = 16.000000000000000000
+      Margins.Right = 16.000000000000000000
+      Size.Width = 368.000000000000000000
+      Size.Height = 600.000000000000000000
+      Size.PlatformDefault = False
+      ItemHeight = 120.000000000000000000
+      ItemWidth = 176.000000000000000000
+    end
+  end
+  object BottomToolBar: TToolBar
+    Align = Bottom
+    Size.Width = 400.000000000000000000
+    Size.Height = 60.000000000000000000
+    Size.PlatformDefault = False
+    object BtnSettings: TButton
+      Align = Left
+      Margins.Left = 16.000000000000000000
+      Size.Width = 80.000000000000000000
+      Size.Height = 60.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Settings'
+    end
+    object BtnReset: TButton
+      Align = Center
+      Size.Width = 80.000000000000000000
+      Size.Height = 60.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Reset'
+    end
+    object BtnStandby: TButton
+      Align = Right
+      Margins.Right = 16.000000000000000000
+      Size.Width = 80.000000000000000000
+      Size.Height = 60.000000000000000000
+      Size.PlatformDefault = False
+      Text = 'Standby'
+    end
+  end
+end

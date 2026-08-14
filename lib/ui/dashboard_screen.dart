@@ -1,3 +1,5 @@
+import 'calibration_screen.dart';
+import 'settings_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../models/data_values.dart';
@@ -25,6 +27,10 @@ class DataValuesNotifier extends Notifier<DataValues> {
       workTime: 120.0,
       batteryVoltage: 12.4,
     );
+  }
+
+  void updateData(DataValues newData) {
+    state = newData;
   }
 }
 
@@ -363,7 +369,7 @@ class DashboardScreen extends ConsumerWidget {
             mainAxisAlignment: MainAxisAlignment.spaceAround,
             children: [
               _buildBottomNavItem(context, Icons.settings, "Settings", true),
-              _buildBottomNavItem(context, Icons.refresh, "Reset", false),
+              _buildBottomNavItem(context, Icons.build, "Reset", false),
               _buildBottomNavItem(context, Icons.power_settings_new, "Standby", false, isDanger: true),
             ],
           ),
@@ -383,7 +389,13 @@ class DashboardScreen extends ConsumerWidget {
     }
 
     return InkWell(
-      onTap: () {},
+      onTap: () {
+        if (label == 'Settings') {
+          Navigator.push(context, MaterialPageRoute(builder: (_) => const SettingsScreen()));
+        } else if (label == 'Reset') {
+          Navigator.push(context, MaterialPageRoute(builder: (_) => const CalibrationScreen()));
+        }
+      },
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -401,4 +413,5 @@ class DashboardScreen extends ConsumerWidget {
       ),
     );
   }
+
 }

@@ -2,6 +2,8 @@ import 'dart:async';
 import 'dart:convert';
 import 'package:flutter_blue_plus/flutter_blue_plus.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../providers/app_providers.dart';
+import '../models/data_values.dart';
 
 const String SERVICE_UUID = "6E400001-B5A3-F393-E0A9-E50E24DCCA9E";
 const String RX_CHARACTERISTIC_UUID = "6E400003-B5A3-F393-E0A9-E50E24DCCA9E";
@@ -153,9 +155,9 @@ class BleService {
 
       double batteryVoltage = 12.0; // Missing in string per notes
 
-      // TODO: Replace 'dataValuesNotifierProvider' with your actual provider
-      // Example implementation:
-      /*
+
+
+
       ref.read(dataValuesNotifierProvider.notifier).updateData(DataValues(
         speed: speed,
         plantedArea: plantedArea,
@@ -180,7 +182,7 @@ class BleService {
         workTime: workTime,
         batteryVoltage: batteryVoltage,
       ));
-      */
+
     } catch(e) {
       print("Error parsing data fields: \$e");
     }

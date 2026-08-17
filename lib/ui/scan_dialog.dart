@@ -1,12 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_blue_plus/flutter_blue_plus.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'ble_service.dart';
+import '../services/ble_service.dart';
+import '../providers/app_providers.dart';
 
 // Assuming you have a Riverpod provider for BleService like this:
 // final bleServiceProvider = Provider((ref) => BleService(ref));
 
-void _showBleScanDialog(BuildContext context, WidgetRef ref) {
+void showBleScanDialog(BuildContext context, WidgetRef ref) {
   // Start scanning
   FlutterBluePlus.startScan(timeout: const Duration(seconds: 15));
 
@@ -67,11 +68,11 @@ void _showBleScanDialog(BuildContext context, WidgetRef ref) {
 
                       // Connect via the BleService
                       // TODO: Ensure you pass the correct provider here
-                      // final bleService = ref.read(bleServiceProvider);
-                      // await bleService.connectToDevice(result.device);
+                      final bleService = ref.read(bleServiceProvider);
+                      await bleService.connectToDevice(result.device);
 
                       // Example of updating UI state:
-                      // ref.read(connectedDeviceNameProvider.notifier).state = deviceName;
+                      ref.read(connectedDeviceNameProvider.notifier).state = deviceName;
 
                       ScaffoldMessenger.of(context).showSnackBar(
                         SnackBar(content: Text('Connected to \$deviceName')),
